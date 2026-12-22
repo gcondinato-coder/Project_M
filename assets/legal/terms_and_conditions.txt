@@ -1,0 +1,97 @@
+PROJECT M.A.N.G.R.O.V.E.
+Terms and Conditions
+
+System: Project M.A.N.G.R.O.V.E. - A GIS-Enabled Spatial Analysis Platform Integrating Orthomosaic Imagery and Soil Assessment for Mangrove Rehabilitation
+Operated for: DENR-PENRO Davao Occidental
+Version: 2.0
+Last updated: October 1, 2026
+
+1. Acceptance of Terms
+By logging into or using Project M.A.N.G.R.O.V.E. ("the System"), through either the web platform or the companion mobile application, you agree to be bound by these Terms and Conditions. If you do not agree, do not use the System. Continued use after an update to these Terms constitutes acceptance of the revised Terms.
+
+2. Description of the System
+Project M.A.N.G.R.O.V.E. is a GIS-based spatial decision-support platform that assists in selecting soil sampling sites for mangrove rehabilitation. The System:
+- Lets users define an Area of Interest (AOI) and generate drone survey mission files;
+- Analyzes uploaded orthomosaic imagery to classify land cover into bare soil, vegetation, and open water, and assigns suitability for soil sampling based on that classification;
+- Generates GPS-guided soil sampling points;
+- Pairs with an Android mobile application and an IoT soil probe to collect, geotag, and synchronize pH, electrical conductivity, moisture, and NPK readings;
+- Suggests suitable mangrove species through the mobile application based on measured pH and salinity, and infers soil type from electrical conductivity and moisture readings;
+- Visualizes results through dashboards, heatmaps, and downloadable reports.
+
+The System is a decision-support tool. It does not fly drones, stitch images into orthomosaics, or perform laboratory-grade chemical analysis, and it does not replace professional environmental or engineering judgment.
+
+3. Eligibility and Authorized Users
+The System is intended for:
+(a) Authorized personnel of the Department of Environment and Natural Resources - Provincial Environment and Natural Resources Office of Davao Occidental ("DENR-PENRO" or "the Office") involved in mangrove rehabilitation and coastal resource management; and
+(b) Evaluators authorized by the developers and Southern Philippines Agri-Business and Marine and Aquatic School of Technology (SPAMAST) during the System's testing and evaluation phase.
+
+The System is not intended for the general public, private individuals, or personnel of other agencies or offices. Access credentials are issued only to individuals authorized by the Office or, for evaluators, by the developers.
+
+4. User Roles
+The System has three user roles:
+- System Administrator - creates and manages Researcher and Field Researcher accounts and system settings. Accounts can be created only by the System Administrator; there is no self-registration;
+- Researcher - uses the web platform to manage projects and Areas of Interest, generate drone missions, upload and classify orthomosaic imagery, view suitability maps, soil data, and species suggestions, and generate reports;
+- Field Researcher - uses the mobile application and soil probe to navigate to sampling points and collect, view, and submit soil readings and species suggestions.
+
+Each user may access only the functions assigned to their role.
+
+5. Account Registration and Security
+- You are responsible for keeping your login credentials confidential and for all activity conducted under your account.
+- You must notify the System Administrator immediately if you suspect unauthorized access to your account.
+- Accounts are non-transferable and may not be shared.
+
+6. Acceptable Use
+When using the System, you agree not to:
+- Use the System for any purpose outside official mangrove rehabilitation and environmental monitoring activities, or outside authorized evaluation activities;
+- Upload imagery, data, or files you do not have the right to use;
+- Attempt to access accounts, data, or system areas you are not authorized to access;
+- Interfere with or disrupt the System's servers, networks, or the IoT soil probe hardware;
+- Reverse-engineer, copy, or redistribute the System's source code or underlying architecture outside of authorized academic or agency purposes;
+- Introduce malware, or probe, scan, or test the vulnerability of the System without authorization.
+
+7. Intellectual Property
+- The System's software, design, and documentation were developed by John Aaron M. Gicana and Godofredo D. Condinato under the Institute of Computing, Engineering, and Technology, SPAMAST. Ownership is governed by SPAMAST's intellectual property policy. The System is the subject of a patent application [filed / in preparation]. No part of the System may be reproduced or reused for commercial purposes without written permission.
+- Field data, soil readings, orthomosaic imagery, and reports generated through use of the System by the Office's personnel remain the property of the Office and the Philippine government, in accordance with applicable government data ownership policy.
+
+8. Accuracy and Limitations of System Output
+You acknowledge and agree that:
+- Land cover classifications are produced by unsupervised clustering (K-Means) of features from a pretrained image model (ResNet18, used without retraining) combined with a vegetation index (VARI). They have not been validated against a labeled ground-truth dataset and should be verified against field-observed conditions.
+- Suitability for soil sampling is assigned by a fixed rule based on land cover: bare soil is prioritized, vegetation is secondary, and open water is excluded from sampling.
+- Species suggestions are based on published pH and salinity tolerance ranges and are guidance only. They do not account for every factor affecting mangrove survival.
+- Soil type is inferred from electrical conductivity and moisture readings and is an estimate, not a laboratory soil texture analysis.
+- Soil probe readings may be affected by sensor drift and require periodic recalibration. Accuracy is not guaranteed under all field conditions.
+- GPS coordinates, waypoints, and mission files are estimates and should be verified against on-the-ground conditions before acting on them.
+- The System does not replace formal soil laboratory analysis, licensed environmental assessment, or professional judgment in rehabilitation planning.
+
+9. Third-Party Tools and Services
+The System is built using open-source frameworks and libraries, including Laravel (PHP), Python, [Flask], PyTorch, scikit-learn, and Leaflet.js. It is hosted on [hosting provider], and network traffic passes through Cloudflare. The developers are not responsible for outages, data loss, or security incidents caused solely by the failure of third-party providers, but will make reasonable efforts to select and maintain reliable providers.
+
+10. Service Availability
+The System is an academic capstone prototype running on limited server resources and is not guaranteed to be available at all times. Maintenance, updates, connectivity issues, or hosting limitations may cause temporary downtime. The developers will make reasonable efforts to notify users of planned maintenance.
+
+11. Mobile Application and Soil Probe Hardware
+- The mobile application and paired IoT soil probe are intended for field use by trained Field Researchers only.
+- Users are responsible for the reasonable care and handling of any soil probe hardware issued to them.
+- Data collected offline is stored on the device until connectivity is restored. Users are responsible for synchronizing data promptly and must not clear the app's storage or uninstall the app before synchronization is confirmed.
+- Mobile functionality may be limited by device compatibility, battery life, and network availability in remote field areas.
+
+12. Suspension and Termination
+The Office or the System Administrators may suspend or terminate a user's access at any time, including in cases of misuse, security concerns, the end of an evaluator's testing period, or when a user is no longer part of the Office's rehabilitation operations.
+
+13. Limitation of Liability
+To the extent permitted by law, the developers and the Office shall not be liable for indirect, incidental, or consequential damages arising from use of the System, including decisions made based on land cover classifications, suitability ratings, species suggestions, soil readings, or generated mission files. The System is provided "as is" and "as available" as an academic capstone prototype, without warranties of any kind, express or implied, beyond its stated scope.
+
+14. User Responsibility
+Users agree to use the System responsibly and in accordance with these Terms. Misuse that causes harm to the Office, the developers, or third parties may result in the responsible party being held accountable under applicable law and agency policy.
+
+15. Governing Law
+These Terms are governed by the laws of the Republic of the Philippines, including the Data Privacy Act of 2012 (Republic Act No. 10173) where it applies to personal data processed by the System.
+
+16. Changes to These Terms
+These Terms may be updated to reflect changes to the System or applicable law. Users will be notified of material changes through the System or by direct notice. The version number and "Last updated" date above will reflect each revision.
+
+17. Contact Information
+For questions about these Terms, contact:
+DENR-PENRO Davao Occidental
+[Office address]
+[Email address] | [Phone number]

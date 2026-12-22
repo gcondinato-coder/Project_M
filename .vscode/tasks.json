@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Project M: Open saved data",
+      "type": "shell",
+      "command": "code",
+      "args": [
+        "--reuse-window",
+        "${env:APPDATA}\\com.example\\projectm\\shared_preferences.json"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "focus": false
+      }
+    }
+  ]
+}
